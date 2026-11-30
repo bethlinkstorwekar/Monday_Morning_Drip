@@ -1,0 +1,247 @@
+{
+  "issue": 11,
+  "date_iso": "2026-11-30",
+  "week_label": "Week of Nov 30, 2026",
+  "breath_title": "What stays human?",
+  "breath_text": "As AI takes on more of the thinking, a commentary argues the bedside exam matters more, for diagnosis and for connection. Residents training through war in Lebanon formed their identities through peers and safe supervision. And the LLM teaching studies so far mostly measure satisfaction, not learning.",
+  "in_this_issue": [
+    "Physical exam in the AI era",
+    "Residency during war",
+    "LLM teaching scoping review"
+  ],
+  "coffee": {
+    "title": "Coffee break with Beth",
+    "note": "In my own words. Written by Beth, not AI.",
+    "paragraphs": [
+      "The Academic Medicine commentary on physical exam in the age of AI was full of good food for thought. I liked the intro idea that exam is actually a tool for connection in addition to lending diagnostic accuracy (I often think about this when listening to the heart of a medically cleared patient boarding while waiting for a psych bed). However, the section on using technology to enhance bedside skill really gave me pause. While it seemed like the authors were trying to argue that emerging tools can fill a gap in skill erosion that has occurred over the last several decades and help us all learn or re-learn to do better exams ... for me, the laundry list examples of powerful tools emerging really begged the question of whether technology could replace the diagnostic aspect of us doing exams in a future state. BUT not the human connection!"
+    ],
+    "sign": "- Beth"
+  },
+  "calendar": [
+    {
+      "mon": "NOV",
+      "day": "30",
+      "text": "<b>APA Call for Member Leaders (today).</b>",
+      "link_label": "APA",
+      "url": "https://www.academicpeds.org/"
+    },
+    {
+      "mon": "DEC",
+      "day": "3",
+      "text": "<b>APA Pillar Award nominations (extended).</b>",
+      "link_label": "APA",
+      "url": "https://www.academicpeds.org/"
+    },
+    {
+      "mon": "DEC",
+      "day": "7",
+      "text": "<b>APA APEX Teaching Program (extended).</b>",
+      "link_label": "APA",
+      "url": "https://www.academicpeds.org/"
+    },
+    {
+      "mon": "DEC",
+      "day": "14",
+      "text": "<b>APA QI Research Conference abstracts.</b>",
+      "link_label": "APA",
+      "url": "https://www.academicpeds.org/"
+    },
+    {
+      "mon": "DEC",
+      "day": "17",
+      "text": "<b>ACGME Clinician Educator Journal Club.</b> 12-1 pm CT.",
+      "link_label": "ACGME",
+      "url": "https://prod.acgme.org/newsroom/e-communication/2026/november-23-2026/"
+    },
+    {
+      "mon": "JAN",
+      "day": "8",
+      "text": "<b>Milestones mid-year window closes.</b>",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/"
+    }
+  ],
+  "top": [
+    {
+      "color": "coral",
+      "chips": [
+        [
+          "Bedside skills",
+          "coral"
+        ],
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "Beth's pick",
+          "coral"
+        ]
+      ],
+      "headline": "Put your hands on the patient: the physical exam in the age of AI",
+      "bullets": [
+        "Commentary: exam skills have declined for decades, which the authors link to diagnostic error, overtesting, higher costs, lost public trust, less empathy, and burnout.",
+        "As clinicians hand cognitive tasks to generative AI, the history and exam gathered at the bedside matter <b>more</b>, not less.",
+        "Their 4 asks: re-examine the exam&#39;s role, design <b>low-touch assessments</b> to teach and test it, bring new technology into the exam, and value it for connection and navigating uncertainty."
+      ],
+      "tip_label": "Try this:",
+      "tip": "on rounds, have one learner present an exam finding that changed the plan, and one moment where the exam built trust with a patient or family.",
+      "citation": "Garibaldi BT, Salvador D, Russell SW. <i>Acad Med</i>. Online Nov 24, 2026. doi:10.1093/acamed/wvag359",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1093/acamed/wvag359"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43076030/"
+        }
+      ]
+    },
+    {
+      "color": "teal",
+      "chips": [
+        [
+          "Supervision",
+          "teal"
+        ],
+        [
+          "Identity",
+          "coral"
+        ]
+      ],
+      "headline": "Becoming a doctor under fire: residents&#39; identity formation during war",
+      "bullets": [
+        "Photo-elicitation interviews with <b>23</b> residents across specialties at an academic center in Lebanon during the 2024 conflict.",
+        "Disrupted training sped up responsibility and autonomy; severe suffering and structural limits brought moral strain and possible moral injury.",
+        "Peer solidarity, <b>psychologically safe supervision</b>, and role modeling helped residents make sense of it and build a more grounded professional self."
+      ],
+      "tip_label": "Why it matters:",
+      "tip": "crises (surges, disasters, staffing gaps) compress autonomy fast. Supervision should support residents&#39; moral and reflective work, not only competence and well-being.",
+      "citation": "Msheik-El Khoury F, Ibrahim H, El Khoury M, et al. <i>Med Educ</i>. Online Nov 24, 2026. doi:10.1111/medu.70363",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1111/medu.70363"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43074744/"
+        }
+      ]
+    },
+    {
+      "color": "purple",
+      "chips": [
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "UME + GME",
+          "slate"
+        ]
+      ],
+      "headline": "LLM tutors are everywhere. The evidence is thinner than the hype",
+      "bullets": [
+        "Scoping review of studies from Jan 2022 to Mar 2026: <b>16</b> used LLMs to teach medical students or residents, mostly simulation with chatbots or virtual patients.",
+        "Most reported favorable results, but mainly on usability, satisfaction, and self-reported confidence. Safety and reproducibility varied; equity was rarely addressed.",
+        "Proposed <b>PESGER</b> framework: pedagogy, evaluation, safety, governance, equity, reproducibility."
+      ],
+      "tip_label": "Try this:",
+      "tip": "before piloting an AI tutor, pick one outcome beyond satisfaction (a skill check or workplace observation) and a plan for checking its errors.",
+      "citation": "Mateus Sanchez JE, Castellanos Dominguez YZ, Solarte David VA. <i>Med Teach</i>. Online Nov 26, 2026. doi:10.1080/0142159X.2026.2756413",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1080/0142159X.2026.2756413"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43096799/"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "text": "<b>ACGME e-Comm (Nov 16 and 23).</b> 2026 Milestones PPV Report released; ADS Public moves to ACGME Cloud Analytics in early 2027; AEC 2027 (Feb 25-27, San Antonio) passed 2,000 registrants.",
+      "links": [
+        {
+          "label": "Nov 23",
+          "url": "https://prod.acgme.org/newsroom/e-communication/2026/november-23-2026/"
+        },
+        {
+          "label": "Nov 16",
+          "url": "https://prod.acgme.org/newsroom/e-communication/2026/november-16-2026/"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "chips": [
+        [
+          "Leadership",
+          "teal"
+        ],
+        [
+          "Peds authors",
+          "coral"
+        ]
+      ],
+      "text": "<b>Holly Humphrey tribute supplement.</b> 11 pieces, incl. dialectical thinking in HPE (Kinnear B et al.), belonging beyond inclusion (Garg PS et al.), and a THINK rubric for trainee moral distress (Carozza S et al.). <i>Acad Med</i> 101(Suppl 1), online Nov 26. <a class=\"more\" href=\"https://doi.org/10.1093/acamed/wvag273\">Garg &rsaquo;</a> <a class=\"more\" href=\"https://doi.org/10.1093/acamed/wvag274\">Carozza &rsaquo;</a>",
+      "link_label": "Kinnear",
+      "url": "https://doi.org/10.1093/acamed/wvag264"
+    },
+    {
+      "chips": [
+        [
+          "Match",
+          "slate"
+        ],
+        [
+          "Recruitment",
+          "teal"
+        ]
+      ],
+      "text": "<b>How many signals is optimal?</b> Signals are now used in 27+ specialties, set by consensus, not data; authors call for mixed-methods work with ERAS/NRMP data (Milan M et al. <i>Acad Med</i>. Nov 23).",
+      "url": "https://doi.org/10.1093/acamed/wvag354"
+    },
+    {
+      "chips": [
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "Teaching",
+          "teal"
+        ]
+      ],
+      "text": "<b>LLMs as &quot;Socratic mirrors.&quot;</b> Design AI tutors around desirable difficulty so they scaffold discovery instead of handing out answers; evidence so far is from outside med ed (Mehta S et al. <i>Acad Med</i>. Nov 23).",
+      "url": "https://doi.org/10.1093/acamed/wvag357"
+    },
+    {
+      "chips": [
+        [
+          "Reasoning",
+          "slate"
+        ],
+        [
+          "AI",
+          "purple"
+        ]
+      ],
+      "text": "<b>Who weighs evidence well?</b> In medicine and physics students, beliefs that science &quot;depends on your point of view&quot; predicted weaker evidence evaluation more than field or year (Horrer A et al. <i>AHSE</i>. Nov 24).",
+      "url": "https://doi.org/10.1007/s10459-026-10602-3"
+    }
+  ],
+  "footer": "PubMed alert (Nov 27; 20 of 74 items shown), JGME-only PubMed alert (Nov 26; 0 items), Academic Pediatrics alerts (Nov 22-29), APA email (Nov 25), Acad Med site, JAMA collection, ACGME e-Comm. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 2-29; others first online Nov 16-29, 2026. Summaries only from abstracts read. No new med ed <i>Acad Pediatr</i>, <i>JGME</i>, or <i>Pediatrics</i> items found. Not checked: 54 PubMed items, <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>Hosp Pediatr</i> beyond alert, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.",
+  "podcast": {
+    "file": "audio/2026-11-30-issue-11.mp3",
+    "bytes": 3018292,
+    "seconds": 377,
+    "voice": "en_US-lessac-high"
+  }
+}
