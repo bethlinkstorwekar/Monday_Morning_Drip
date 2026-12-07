@@ -1,0 +1,240 @@
+{
+  "issue": 12,
+  "date_iso": "2026-12-07",
+  "week_label": "Week of Dec 7, 2026",
+  "breath_title": "Who stays, who stumbles, and who tells the story?",
+  "breath_text": "Twenty years of national data show which pediatric trainees are most likely to leave or be dismissed. Doctors telling students about their own serious mistakes helped learners accept fallibility. And as families bring chatbot diagnoses to clinic, a new review names 5 ways LLMs fail and says trainees should learn to spot them.",
+  "in_this_issue": [
+    "Peds trainee attrition",
+    "Mistake stories panel",
+    "LLM failure modes in DBP"
+  ],
+  "coffee": {
+    "title": "Coffee break with Beth",
+    "note": "In my own words. Written by Beth, not AI.",
+    "paragraphs": [
+      "This week I have to call out the storytelling study from Medical Teacher because it featured an &quot;everybody makes mistakes panel&quot; in which faculty shared mistakes stories, and then invited students to complete a survey. They had a very high response rate of 77% and were able to elicit reactions including a bit of modified qualitative data from students. This model seems similar to the workshop [a colleague] led us in last fall at peds med ed. I am excited to see other educators doing the good work of [my colleague] to proselytize mistake-making as a normal part of development for all of us.",
+      "PS: Please do read the thought-provoking attrition study too!"
+    ],
+    "sign": "- Beth"
+  },
+  "calendar": [
+    {
+      "mon": "DEC",
+      "day": "14",
+      "text": "<b>APA QI Research Conference abstracts.</b>",
+      "link_label": "APA",
+      "url": "https://www.academicpeds.org/"
+    },
+    {
+      "mon": "DEC",
+      "day": "17",
+      "text": "<b>ACGME Clinician Educator Journal Club.</b> 12-1 pm CT.",
+      "link_label": "ACGME",
+      "url": "https://prod.acgme.org/newsroom/e-communication/2026/november-23-2026/"
+    },
+    {
+      "mon": "JAN",
+      "day": "8",
+      "text": "<b>Milestones mid-year window closes.</b>",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/"
+    },
+    {
+      "mon": "FEB",
+      "day": "25",
+      "text": "<b>ACGME AEC 2027, San Antonio.</b> Feb 25-27.",
+      "link_label": "ACGME",
+      "url": "https://prod.acgme.org/newsroom/e-communication/"
+    }
+  ],
+  "top": [
+    {
+      "color": "teal",
+      "chips": [
+        [
+          "Peds GME",
+          "teal"
+        ],
+        [
+          "Equity",
+          "coral"
+        ],
+        [
+          "Beth's pick",
+          "coral"
+        ]
+      ],
+      "headline": "Who leaves pediatric training? 20 years of attrition data",
+      "bullets": [
+        "GME Track data, 2001-2021: <b>85,906</b> records, <b>60,867 (71%)</b> residents. Attrition = dismissal, withdrawal, or transfer.",
+        "Residents: URiM residents had higher odds of dismissal and any attrition; men had higher odds of every type; non-US citizens had higher odds of dismissal, withdrawal, and any attrition.",
+        "Fellows: URiM and men had higher odds of dismissal; non-US-citizen fellows had higher odds of withdrawal and any attrition."
+      ],
+      "tip_label": "Why it matters:",
+      "tip": "the authors call for targeted retention efforts, plus mentorship and <b>equitable assessment and remediation</b> for every trainee. Worth a look at your own CCC and remediation data.",
+      "citation": "Montez K, Russell G, Generale L, et al. <i>Pediatrics</i>. Online Dec 4, 2026. doi:10.1542/peds.2026-076593",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1542/peds.2026-076593"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132105/"
+        }
+      ]
+    },
+    {
+      "color": "coral",
+      "chips": [
+        [
+          "Well-being",
+          "coral"
+        ],
+        [
+          "UME",
+          "slate"
+        ],
+        [
+          "Beth's pick",
+          "coral"
+        ]
+      ],
+      "headline": "Everybody makes mistakes: doctors&#39; error stories help students face fallibility",
+      "bullets": [
+        "After a panel where doctors shared their own serious medical mistakes, <b>77%</b> of 360 invited senior students returned a survey.",
+        "Nearly all valued the session; most reported <b>changed views of life as a doctor</b>. Emotions were mostly positive.",
+        "What drew students in: storyteller candor, relatability, and generosity. Themes: calibrating expectations, openness to mistakes, shared humanity, and reconciling with fallibility."
+      ],
+      "tip_label": "Try this:",
+      "tip": "invite 2-3 respected faculty to tell a real mistake story at intern orientation or noon conference, then debrief: what helped you cope?",
+      "citation": "Harrison J, Leech M, Molloy E, Bearman M. <i>Med Teach</i>. Online Dec 3, 2026. doi:10.1080/0142159X.2026.2771775",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1080/0142159X.2026.2771775"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43130990/"
+        }
+      ]
+    },
+    {
+      "color": "purple",
+      "chips": [
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "Peds",
+          "teal"
+        ]
+      ],
+      "headline": "Name the failure: 5 ways LLMs go wrong in developmental-behavioral pediatrics",
+      "bullets": [
+        "Narrative review: families arrive with chatbot diagnoses, and LLMs reason unreliably with realistic clinical inputs.",
+        "<b>5 failure modes</b> to name: input-structure instability, sycophancy, hallucinated criteria, differential collapse, and bias amplification.",
+        "Offers a framework for screening, counseling, and response, and contrasts consumer LLMs with the <b>3</b> FDA-authorized DBP devices."
+      ],
+      "tip_label": "Try this:",
+      "tip": "in continuity clinic, have residents paste a messy case into a chatbot, then label which of the 5 failure modes they see.",
+      "citation": "James V, Sklar J, Silverman M. <i>Pediatrics</i>. Online Dec 4, 2026. doi:10.1542/peds.2026-078032",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1542/peds.2026-078032"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43132106/"
+        }
+      ]
+    }
+  ],
+  "acadpeds": [
+    {
+      "chips": [
+        [
+          "Teaching",
+          "teal"
+        ],
+        [
+          "Nuts &amp; bolts",
+          "slate"
+        ]
+      ],
+      "text": "<b>Nuts and Bolts: The One Minute Preceptor.</b> Title only; no abstract available yet.",
+      "authors": "Ward K. In press per Dec 7, 2026 alert.",
+      "link_label": "Article",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1876285926005486"
+    }
+  ],
+  "quick": [
+    {
+      "chips": [
+        [
+          "Uncertainty",
+          "teal"
+        ],
+        [
+          "Residents",
+          "teal"
+        ]
+      ],
+      "text": "<b>Living with uncertainty.</b> 6 GP trainees interviewed twice, 6 months apart: uncertainty felt omnipresent and disorienting, then became shared with patients as training went on (Gardner NP et al. <i>Med Teach</i>. Dec 3).",
+      "url": "https://doi.org/10.1080/0142159X.2026.2771773"
+    },
+    {
+      "chips": [
+        [
+          "Well-being",
+          "coral"
+        ],
+        [
+          "Identity",
+          "coral"
+        ]
+      ],
+      "text": "<b>Behind the mask.</b> Among 462 Australian physicians, 2 of 5 profiles suppressed emotions despite intact awareness, tied to control-oriented beliefs. Target beliefs, not capacity (Lister B et al. <i>Med Teach</i>. Nov 29).",
+      "url": "https://doi.org/10.1080/0142159X.2026.2735286"
+    },
+    {
+      "chips": [
+        [
+          "Admissions",
+          "slate"
+        ],
+        [
+          "Equity",
+          "coral"
+        ]
+      ],
+      "text": "<b>Validity vs equity in admissions.</b> Dutch cohorts (2,121 applicants): migration background and prior education tracked with admission; pre-university GPA predicted first-year credits best (OR 6.0); CV score didn&#39;t (Woltman AM et al. <i>Med Teach</i>. Nov 27).",
+      "url": "https://doi.org/10.1080/0142159X.2026.2759789"
+    },
+    {
+      "chips": [
+        [
+          "Leadership",
+          "teal"
+        ],
+        [
+          "Curriculum",
+          "slate"
+        ]
+      ],
+      "text": "<b>Leading change from the middle.</b> 18 faculty leading a curriculum change at Stellenbosch found it non-linear and sometimes disorienting; they brokered change through relationships and felt underprepared (Smit L et al. <i>Med Teach</i>. Nov 28).",
+      "url": "https://doi.org/10.1080/0142159X.2026.2763491"
+    }
+  ],
+  "footer": "PubMed alert (Dec 4; 20 items), JGME-only PubMed alert (Dec 3; 0 items), Academic Pediatrics alerts (Dec 2, Dec 7), Acad Med site, JAMA collection, ACGME e-Comm. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 9-Dec 6; others first online Nov 23-Dec 6, 2026. Summaries only from abstracts read. No new <i>JGME</i> items; no new ACGME e-Comm after Nov 23. Not checked: <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.",
+  "podcast": {
+    "file": "audio/2026-12-07-issue-12.mp3",
+    "bytes": 2690821,
+    "seconds": 336,
+    "voice": "en_US-lessac-high"
+  }
+}

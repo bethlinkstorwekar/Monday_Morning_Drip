@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issue 12 - The Monday Morning Drip</title>
+<meta name="description" content="Who stays, who stumbles, and who tells the story?">
+<meta property="og:title" content="Issue 12 - The Monday Morning Drip">
+<meta property="og:description" content="Who stays, who stumbles, and who tells the story?">
+<meta property="og:image" content="https://bethlinkstorwekar.github.io/Monday_Morning_Drip/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+<link rel="alternate" type="application/rss+xml" title="The Monday Morning Drip" href="../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Monday Morning Drip (podcast)" href="../podcast.xml">
+<style>
+:root{--teal:#0e6e73;--teal-dk:#0a5357;--coral:#e2574c;--purple:#6b4c9a;--slate:#44525f;--gold:#f4b73f;
+--ink:#1d2733;--muted:#5a6776;--line:#dfe4e9;--cream:#fff6e0;--blush:#fdecea;--mint:#e3f3f2;
+--gray:#f2f4f6;--page:#f5f3ee;--card:#ffffff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 Helvetica,Arial,sans-serif}
+a{color:var(--teal)}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* sticky top bar */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{font:bold 22px/1.1 var(--serif);color:var(--teal);text-decoration:none;flex:1}
+.brand span{color:var(--coral)}
+.brand small{display:block;font:italic 13px var(--serif);color:var(--muted);font-weight:normal}
+.pills{display:flex;gap:8px}
+.pill{text-decoration:none;font-weight:bold;font-size:14px;padding:9px 16px;border-radius:999px;
+  border:2px solid var(--teal);color:var(--teal);white-space:nowrap}
+.pill.on{background:var(--teal);color:#fff}
+.pill:hover{box-shadow:0 2px 8px rgba(14,110,115,.25)}
+
+.switch{display:flex;border:2px solid var(--teal);border-radius:14px;overflow:hidden;background:#fff}
+.seg{display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:var(--teal);padding:6px 18px;min-width:150px;line-height:1.2}
+.seg + .seg{border-left:2px solid var(--teal)}
+.seg .t{font-weight:bold;font-size:15px}
+.seg .s{font-size:11.5px;color:var(--muted);margin-top:2px}
+.seg.on{background:var(--teal);color:#fff}.seg.on .s{color:#d6ecea}
+.seg:not(.on):hover{background:var(--mint)}
+
+/* past issues band */
+.past{background:var(--teal);color:#fff}
+.past .w{padding-top:18px;padding-bottom:18px}
+.past-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.past-t{font:bold 20px var(--serif)}
+.past-all{background:var(--gold);color:var(--ink);font-weight:bold;text-decoration:none;padding:9px 18px;border-radius:999px;white-space:nowrap}
+.past-all:hover{filter:brightness(1.05);box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.pcs{display:flex;gap:12px;margin-top:14px;overflow-x:auto;padding-bottom:4px}
+.pc{flex:0 0 250px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px 14px;
+  text-decoration:none;color:#fff;display:flex;flex-direction:column;gap:3px}
+.pc:hover{background:rgba(255,255,255,.18)}
+.pn{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#ffd98a}
+.ph{font:bold 16px/1.3 var(--serif)}
+.pd{font-size:12px;color:#d6ecea}
+.past-bottom{margin-top:10px}
+
+/* hero */
+.hero{background:var(--cream);border-bottom:4px solid var(--teal)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;padding-top:40px;padding-bottom:40px;align-items:start}
+.kicker{font-size:12px;letter-spacing:1.5px;color:var(--coral);font-weight:bold;text-transform:uppercase}
+.hero h1{font:bold 46px/1.08 var(--serif);margin:10px 0 14px;color:var(--ink)}
+.hero .lede{font-size:18px;line-height:1.6;margin:0}
+.inissue{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.inissue b{font-size:12px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-right:2px}
+.inissue a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;
+  text-decoration:none;color:var(--ink)}
+.inissue a:hover{border-color:var(--teal);color:var(--teal)}
+.side-hero{display:flex;flex-direction:column;gap:14px}
+.listen{background:var(--teal);color:#fff;border-radius:16px;padding:18px 18px 16px;box-shadow:0 6px 20px rgba(14,110,115,.25)}
+.listen .lt{font:bold 20px var(--serif)}
+.listen .ls{font-size:13px;color:#d6ecea;margin:2px 0 12px}
+.listen audio{width:100%;display:block}
+.listen a{color:#fff}
+.meta{font-size:14px;color:var(--muted)}
+.ainote{border:1px dashed #d9cfae;border-radius:10px;padding:10px 12px;font-size:12.5px;color:var(--muted);background:rgba(255,255,255,.5)}
+.older{background:var(--blush);border-radius:10px;padding:10px 14px;font-size:14px}
+
+/* body grid */
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:40px;padding-top:36px;padding-bottom:20px}
+.aside{position:sticky;top:84px;align-self:start;display:flex;flex-direction:column;gap:22px}
+.sec{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:12px;font-weight:bold;letter-spacing:1.5px;white-space:nowrap;text-transform:uppercase}
+.sec::after{content:"";flex:1;border-bottom:2px solid currentColor;opacity:.8}
+.block{margin-bottom:36px}
+.more{font-weight:bold;text-decoration:none;white-space:nowrap}
+.chip{display:inline-block;font-size:10.5px;font-weight:bold;letter-spacing:.5px;padding:3px 8px;border-radius:999px;margin-right:4px;text-transform:uppercase;vertical-align:middle}
+
+/* top reads */
+.card{background:var(--card);border-radius:16px;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.04);
+  display:grid;grid-template-columns:64px minmax(0,1fr);overflow:hidden;scroll-margin-top:84px}
+.card .num{background:var(--c);color:#fff;font:bold 34px var(--serif);display:flex;justify-content:center;padding-top:18px}
+.card .in{padding:18px 22px 20px}
+.card h3{font:bold 23px/1.25 var(--serif);margin:10px 0 12px}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin-bottom:8px}.card li::marker{color:var(--c);font-weight:bold}
+.tip{background:var(--gray);border-left:4px solid var(--c);border-radius:0 10px 10px 0;padding:10px 14px;font-size:15px;margin:4px 0 12px}
+.tip b{color:var(--c)}
+.cite{font-size:12.5px;color:var(--muted)}
+.btn{display:inline-block;font-size:13px;font-weight:bold;color:#fff;background:var(--c);text-decoration:none;padding:8px 16px;border-radius:999px;margin:12px 6px 0 0}
+.btn:hover{filter:brightness(1.1)}
+
+/* Coffee Break with Beth (human-written column) */
+.coffee{background:var(--cream);border:2px solid var(--gold);border-radius:16px;padding:18px 22px;margin-bottom:28px}
+.coffee .ck{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:var(--coral);text-transform:uppercase}
+.coffee .cn{font-size:12.5px;font-style:italic;color:var(--muted);margin-top:2px}
+.coffee .ct{margin-top:10px;font-size:16px;line-height:1.65}
+.coffee .ct p{margin:0 0 10px}
+.coffee .cs{font:italic 16px var(--serif)}
+
+/* sidebar */
+.cal{background:var(--card);border-radius:16px;padding:18px 18px 6px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-top:5px solid var(--coral)}
+.ev{display:flex;gap:12px;align-items:flex-start;padding-bottom:14px;font-size:14.5px;line-height:1.45}
+.date{flex:0 0 50px;border:2px solid var(--coral);border-radius:8px;overflow:hidden;text-align:center;background:#fff}
+.date .m{background:var(--coral);color:#fff;font-size:10px;font-weight:bold;letter-spacing:1px;padding:2px 0}
+.date .d{font:bold 20px var(--serif);padding:2px 0 3px}
+.news{background:var(--mint);border-radius:14px;padding:16px 18px;margin-bottom:12px;font-size:14.5px}
+
+/* card grids */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tile{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06);font-size:15px;border-top:4px solid var(--line)}
+.tile .chips{margin-bottom:8px}
+.tile .au{color:var(--muted);font-size:13px}
+.tiles.quick .tile{font-size:14.5px;background:transparent;box-shadow:none;border:1px solid var(--line);border-top:4px solid var(--line)}
+
+.foot{background:var(--card);border-radius:14px;padding:16px 18px;font-size:13px;color:var(--muted);margin:10px 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.sign{text-align:center;font-size:13px;color:var(--muted);padding:6px 0 18px}
+.nav{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding-bottom:40px}
+.nav a{font-weight:bold;text-decoration:none}
+
+/* archive */
+.arch-hero h1{font-size:40px}
+.issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px;padding:36px 0 50px}
+.issue{display:block;background:var(--card);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);
+  box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.04);border-top:5px solid var(--teal);transition:transform .15s}
+.issue:hover{transform:translateY(-2px)}
+.issue .n{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:var(--coral);text-transform:uppercase}
+.issue h2{font:bold 22px/1.25 var(--serif);margin:6px 0 8px;color:var(--teal)}
+.issue p{margin:0 0 10px;font-size:14.5px;color:var(--muted)}
+.issue .tags{font-size:13px;color:var(--ink)}
+.badges{margin-top:8px;min-height:20px}
+.badge{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;font-size:11px;font-weight:bold;padding:2px 9px;margin-right:6px}
+.issue.latest{border-top-color:var(--coral)}
+
+@media (max-width:900px){
+  .hero .w,.grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .aside{display:contents}
+  .aside .s-cal{order:-1}.aside .s-news{order:1}
+  .hero h1{font-size:34px}
+}
+@media (max-width:560px){
+  .w{padding:0 16px}
+  .top .w{flex-wrap:wrap;gap:8px;padding-top:8px;padding-bottom:10px}
+  .brand{font-size:19px}.brand small{display:none}
+  .switch{width:100%}.seg{flex:1;min-width:0;padding:6px 10px;text-align:center}
+  .seg .t{font-size:14px}
+  .past-t{font-size:17px}.past-all{padding:7px 14px;font-size:14px}.pc{flex-basis:210px}
+  .hero .w{padding-top:26px;padding-bottom:26px}
+  .hero h1{font-size:29px}.hero .lede{font-size:16.5px}
+  .card{grid-template-columns:minmax(0,1fr)}
+  .card .num{justify-content:flex-start;padding:8px 18px;font-size:22px}
+  .card .in{padding:14px 16px 16px}.card h3{font-size:20px}
+  .tiles,.issues{grid-template-columns:minmax(0,1fr)}
+}
+</style></head>
+<body><header class="top"><div class="w"><a class="brand" href="../index.html">The Monday Morning <span>Drip</span><small>Pediatric med ed for the busy educator</small></a><nav class="switch" aria-label="Site"><a class="seg on" href="../index.html" aria-current="page"><span class="t">&#9749; Current issue</span><span class="s">Issue 12</span></a><a class="seg" href="../archive.html"><span class="t">&#128218; Archive</span><span class="s">Browse all 12 issues</span></a></nav></div></header><section class="hero"><div class="w"><div><div class="kicker">Issue 12 &middot; Week of Dec 7, 2026</div><h1>Who stays, who stumbles, and who tells the story?</h1><p class="lede">Twenty years of national data show which pediatric trainees are most likely to leave or be dismissed. Doctors telling students about their own serious mistakes helped learners accept fallibility. And as families bring chatbot diagnoses to clinic, a new review names 5 ways LLMs fail and says trainees should learn to spot them.</p><div class="inissue"><b>In this issue</b><a href="#read-1">Peds trainee attrition</a><a href="#read-2">Mistake stories panel</a><a href="#read-3">LLM failure modes in DBP</a></div></div><div class="side-hero"><section class="listen"><div class="lt">&#127911; Listen to this issue</div><div class="ls">~6-min audio edition &middot; AI-narrated &middot; <a href="../podcast.xml">Subscribe</a></div><audio controls preload="none" src="../audio/2026-12-07-issue-12.mp3"></audio></section><div class="meta">&#9749; Freshly brewed every Monday &middot; ~5-min read</div><div class="ainote"><b>Heads up:</b> this digest is AI-generated (compiled by Claude) and may not have been fully checked by me. Summaries can contain errors, so please verify with the original source before citing or acting on anything.</div></div></div></section><section class="past past-top"><div class="w"><div class="past-head"><div class="past-t">&#128218; Catch up on past issues</div><a class="past-all" href="../archive.html">See all 12 issues &rarr;</a></div><div class="pcs"><a class="pc" href="../issues/2026-11-30-issue-11.html"><span class="pn">Issue 11 &middot; Audio</span><span class="ph">What stays human?</span><span class="pd">Week of Nov 30, 2026</span></a><a class="pc" href="../issues/2026-11-23-issue-10.html"><span class="pn">Issue 10 &middot; Audio</span><span class="ph">Judge, coach, or co-signer?</span><span class="pd">Week of Nov 23, 2026</span></a><a class="pc" href="../issues/2026-11-16-issue-9.html"><span class="pn">Issue 9 &middot; Audio</span><span class="ph">It&#39;s the environment, not the checklist.</span><span class="pd">Week of Nov 16, 2026</span></a><a class="pc" href="../issues/2026-11-09-issue-8.html"><span class="pn">Issue 8 &middot; Audio</span><span class="ph">Keep the human in the loop.</span><span class="pd">Week of Nov 9, 2026</span></a></div></div></section><div class="w grid"><main><section class="coffee"><div class="ck">&#9749; Coffee break with Beth</div><div class="cn">In my own words. Written by Beth, not AI.</div><div class="ct"><p>This week I have to call out the storytelling study from Medical Teacher because it featured an &quot;everybody makes mistakes panel&quot; in which faculty shared mistakes stories, and then invited students to complete a survey. They had a very high response rate of 77% and were able to elicit reactions including a bit of modified qualitative data from students. This model seems similar to the workshop [a colleague] led us in last fall at peds med ed. I am excited to see other educators doing the good work of [my colleague] to proselytize mistake-making as a normal part of development for all of us.</p><p>PS: Please do read the thought-provoking attrition study too!</p><div class="cs">- Beth</div></div></section><div class="sec" style="color:var(--teal)">Top reads</div><article class="card" id="read-1" style="--c:#0e6e73"><div class="num">1</div><div class="in"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Peds GME</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Equity</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Beth&#x27;s pick</span><h3>Who leaves pediatric training? 20 years of attrition data</h3><ul><li>GME Track data, 2001-2021: <b>85,906</b> records, <b>60,867 (71%)</b> residents. Attrition = dismissal, withdrawal, or transfer.</li><li>Residents: URiM residents had higher odds of dismissal and any attrition; men had higher odds of every type; non-US citizens had higher odds of dismissal, withdrawal, and any attrition.</li><li>Fellows: URiM and men had higher odds of dismissal; non-US-citizen fellows had higher odds of withdrawal and any attrition.</li></ul><div class="tip"><b>Why it matters:</b> the authors call for targeted retention efforts, plus mentorship and <b>equitable assessment and remediation</b> for every trainee. Worth a look at your own CCC and remediation data.</div><div class="cite">Montez K, Russell G, Generale L, et al. <i>Pediatrics</i>. Online Dec 4, 2026. doi:10.1542/peds.2026-076593</div><a class="btn" href="https://doi.org/10.1542/peds.2026-076593">Full text &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43132105/">Abstract (PubMed) &rsaquo;</a></div></article><article class="card" id="read-2" style="--c:#e2574c"><div class="num">2</div><div class="in"><span class="chip" style="color:#e2574c;background:#e2574c1a">Well-being</span><span class="chip" style="color:#44525f;background:#44525f1a">UME</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Beth&#x27;s pick</span><h3>Everybody makes mistakes: doctors&#39; error stories help students face fallibility</h3><ul><li>After a panel where doctors shared their own serious medical mistakes, <b>77%</b> of 360 invited senior students returned a survey.</li><li>Nearly all valued the session; most reported <b>changed views of life as a doctor</b>. Emotions were mostly positive.</li><li>What drew students in: storyteller candor, relatability, and generosity. Themes: calibrating expectations, openness to mistakes, shared humanity, and reconciling with fallibility.</li></ul><div class="tip"><b>Try this:</b> invite 2-3 respected faculty to tell a real mistake story at intern orientation or noon conference, then debrief: what helped you cope?</div><div class="cite">Harrison J, Leech M, Molloy E, Bearman M. <i>Med Teach</i>. Online Dec 3, 2026. doi:10.1080/0142159X.2026.2771775</div><a class="btn" href="https://doi.org/10.1080/0142159X.2026.2771775">Full text &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43130990/">Abstract (PubMed) &rsaquo;</a></div></article><article class="card" id="read-3" style="--c:#6b4c9a"><div class="num">3</div><div class="in"><span class="chip" style="color:#6b4c9a;background:#6b4c9a1a">AI</span><span class="chip" style="color:#0e6e73;background:#0e6e731a">Peds</span><h3>Name the failure: 5 ways LLMs go wrong in developmental-behavioral pediatrics</h3><ul><li>Narrative review: families arrive with chatbot diagnoses, and LLMs reason unreliably with realistic clinical inputs.</li><li><b>5 failure modes</b> to name: input-structure instability, sycophancy, hallucinated criteria, differential collapse, and bias amplification.</li><li>Offers a framework for screening, counseling, and response, and contrasts consumer LLMs with the <b>3</b> FDA-authorized DBP devices.</li></ul><div class="tip"><b>Try this:</b> in continuity clinic, have residents paste a messy case into a chatbot, then label which of the 5 failure modes they see.</div><div class="cite">James V, Sklar J, Silverman M. <i>Pediatrics</i>. Online Dec 4, 2026. doi:10.1542/peds.2026-078032</div><a class="btn" href="https://doi.org/10.1542/peds.2026-078032">Full text &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43132106/">Abstract (PubMed) &rsaquo;</a></div></article></main><aside class="aside"><section class="s-cal"><div class="sec" style="color:var(--coral)">Mark your calendar</div><div class="cal"><div class="ev"><div class="date"><div class="m">DEC</div><div class="d">14</div></div><div><b>APA QI Research Conference abstracts.</b> <a class="more" href="https://www.academicpeds.org/">APA &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">DEC</div><div class="d">17</div></div><div><b>ACGME Clinician Educator Journal Club.</b> 12-1 pm CT. <a class="more" href="https://prod.acgme.org/newsroom/e-communication/2026/november-23-2026/">ACGME &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">JAN</div><div class="d">8</div></div><div><b>Milestones mid-year window closes.</b> <a class="more" href="https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/">ACGME &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">FEB</div><div class="d">25</div></div><div><b>ACGME AEC 2027, San Antonio.</b> Feb 25-27. <a class="more" href="https://prod.acgme.org/newsroom/e-communication/">ACGME &rsaquo;</a></div></div></div></section></aside></div><div class="w"><section class="block"><div class="sec" style="color:var(--slate)">From Academic Pediatrics</div><div class="tiles"><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Teaching</span><span class="chip" style="color:#44525f;background:#44525f1a">Nuts &amp;amp; bolts</span></div><b>Nuts and Bolts: The One Minute Preceptor.</b> Title only; no abstract available yet. <span class="au">Ward K. In press per Dec 7, 2026 alert.</span> <a class="more" href="https://www.sciencedirect.com/science/article/pii/S1876285926005486">Article &rsaquo;</a></div></div></section><section class="block"><div class="sec" style="color:var(--slate)">Quick hits</div><div class="tiles quick"><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Uncertainty</span><span class="chip" style="color:#0e6e73;background:#0e6e731a">Residents</span></div><b>Living with uncertainty.</b> 6 GP trainees interviewed twice, 6 months apart: uncertainty felt omnipresent and disorienting, then became shared with patients as training went on (Gardner NP et al. <i>Med Teach</i>. Dec 3). <a class="more" href="https://doi.org/10.1080/0142159X.2026.2771773">Full text &rsaquo;</a></div><div class="tile" style="border-top-color:#e2574c"><div class="chips"><span class="chip" style="color:#e2574c;background:#e2574c1a">Well-being</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Identity</span></div><b>Behind the mask.</b> Among 462 Australian physicians, 2 of 5 profiles suppressed emotions despite intact awareness, tied to control-oriented beliefs. Target beliefs, not capacity (Lister B et al. <i>Med Teach</i>. Nov 29). <a class="more" href="https://doi.org/10.1080/0142159X.2026.2735286">Full text &rsaquo;</a></div><div class="tile" style="border-top-color:#44525f"><div class="chips"><span class="chip" style="color:#44525f;background:#44525f1a">Admissions</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Equity</span></div><b>Validity vs equity in admissions.</b> Dutch cohorts (2,121 applicants): migration background and prior education tracked with admission; pre-university GPA predicted first-year credits best (OR 6.0); CV score didn&#39;t (Woltman AM et al. <i>Med Teach</i>. Nov 27). <a class="more" href="https://doi.org/10.1080/0142159X.2026.2759789">Full text &rsaquo;</a></div><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Leadership</span><span class="chip" style="color:#44525f;background:#44525f1a">Curriculum</span></div><b>Leading change from the middle.</b> 18 faculty leading a curriculum change at Stellenbosch found it non-linear and sometimes disorienting; they brokered change through relationships and felt underprepared (Smit L et al. <i>Med Teach</i>. Nov 28). <a class="more" href="https://doi.org/10.1080/0142159X.2026.2763491">Full text &rsaquo;</a></div></div></section><div class="foot"><b style="color:var(--ink)">Sources &amp; caveats:</b> PubMed alert (Dec 4; 20 items), JGME-only PubMed alert (Dec 3; 0 items), Academic Pediatrics alerts (Dec 2, Dec 7), Acad Med site, JAMA collection, ACGME e-Comm. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 9-Dec 6; others first online Nov 23-Dec 6, 2026. Summaries only from abstracts read. No new <i>JGME</i> items; no new ACGME e-Comm after Nov 23. Not checked: <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.</div></div><section class="past past-bottom"><div class="w"><div class="past-head"><div class="past-t">&#128218; Keep reading: more from the archive</div><a class="past-all" href="../archive.html">See all 12 issues &rarr;</a></div><div class="pcs"><a class="pc" href="../issues/2026-11-30-issue-11.html"><span class="pn">Issue 11 &middot; Audio</span><span class="ph">What stays human?</span><span class="pd">Week of Nov 30, 2026</span></a><a class="pc" href="../issues/2026-11-23-issue-10.html"><span class="pn">Issue 10 &middot; Audio</span><span class="ph">Judge, coach, or co-signer?</span><span class="pd">Week of Nov 23, 2026</span></a><a class="pc" href="../issues/2026-11-16-issue-9.html"><span class="pn">Issue 9 &middot; Audio</span><span class="ph">It&#39;s the environment, not the checklist.</span><span class="pd">Week of Nov 16, 2026</span></a><a class="pc" href="../issues/2026-11-09-issue-8.html"><span class="pn">Issue 8 &middot; Audio</span><span class="ph">Keep the human in the loop.</span><span class="pd">Week of Nov 9, 2026</span></a></div></div></section><div class="w"><div class="sign">The Monday Morning Drip &middot; AI-generated by Claude, not fully reviewed &middot; see you next Monday &#9749;</div></div><div class="w"><nav class="nav"><a href="../issues/2026-11-30-issue-11.html">&lsaquo; Issue 11</a><a href="../archive.html">All issues</a><span></span></nav></div></body></html>
