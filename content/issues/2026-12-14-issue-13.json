@@ -1,0 +1,262 @@
+{
+  "issue": 13,
+  "date_iso": "2026-12-14",
+  "week_label": "Week of Dec 14, 2026",
+  "breath_title": "Who gets a voice in how we teach and judge?",
+  "breath_text": "Families stepped up as faculty for national grand rounds on ableism. Three-year MD grads met residency expectations about as often as four-year grads. And since ChatGPT arrived, application essays got fancier words and higher reading levels, which raises a fair question about what essays still tell us.",
+  "in_this_issue": [
+    "Families as faculty",
+    "3-year MD readiness",
+    "GenAI and essays"
+  ],
+  "coffee": {
+    "title": "Coffee break with Beth",
+    "note": "In my own words. Written by Beth, not AI.",
+    "paragraphs": [
+      "The FLAG rounds piece in Pediatrics is so inspiring — a wonderful way to elevate families as faculty in our education and use a virtual platform to enable meaningful reach. And, imagine my delight to see my amazing national mentor for ESP [name omitted] as an author."
+    ],
+    "sign": "- Beth"
+  },
+  "calendar": [
+    {
+      "mon": "DEC",
+      "day": "16",
+      "text": "<b>ACGME AEC early-bird rate ends.</b> Full-day courses Feb 25.",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/december-7-2026/"
+    },
+    {
+      "mon": "DEC",
+      "day": "17",
+      "text": "<b>ACGME Clinician Educator Journal Club:</b> &quot;Supervising Resident AI Use Without Losing the Learning.&quot; 12-1 pm CT.",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/december-7-2026/"
+    },
+    {
+      "mon": "JAN",
+      "day": "8",
+      "text": "<b>Milestones mid-year window closes.</b>",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/"
+    },
+    {
+      "mon": "JAN",
+      "day": "25",
+      "text": "<b>ACGME LINC: preparing for Resident/Fellow/Faculty Surveys.</b> 5-6 pm CT.",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/december-7-2026/"
+    }
+  ],
+  "top": [
+    {
+      "color": "coral",
+      "chips": [
+        [
+          "Peds",
+          "teal"
+        ],
+        [
+          "Disability",
+          "coral"
+        ],
+        [
+          "Beth's pick",
+          "coral"
+        ]
+      ],
+      "headline": "Families as faculty: FLAG Rounds put caregivers at the podium",
+      "bullets": [
+        "Family-Led Academic Grand (FLAG) Rounds: <b>national, virtual</b> sessions on ableism, designed and delivered with families of children with disabilities.",
+        "The team trained <b>13 families</b> as family faculty; each tied a personal narrative to competency-based objectives and partnering strategies.",
+        "Feasible and acceptable for a multidisciplinary, geographically diverse audience, and attendees made <b>specific practice-change commitments</b>."
+      ],
+      "tip_label": "Try this:",
+      "tip": "invite one family to co-lead a noon conference or grand rounds with a faculty partner. Give them the objectives in advance and pay them as faculty.",
+      "citation": "Coleman CL, Gerber DM, Kloster H, Brooks M, Chödrön GS, Coller RJ, Huth K. <i>Pediatrics</i>. Online Dec 10, 2026. doi:10.1542/peds.2026-078327",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1542/peds.2026-078327"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160322/"
+        }
+      ]
+    },
+    {
+      "color": "teal",
+      "chips": [
+        [
+          "UME to GME",
+          "teal"
+        ],
+        [
+          "Readiness",
+          "teal"
+        ]
+      ],
+      "headline": "Three-year MDs: just as ready for residency?",
+      "bullets": [
+        "AAMC Resident Readiness Survey, 2019-20 to 2023-24: <b>43,265</b> graduates (<b>372</b> from accelerated 3-year MD programs).",
+        "PDs said <b>1.1%</b> of accelerated vs <b>2.8%</b> of 4-year grads did not meet expectations in the first 6 months; overall, 97.2% met or exceeded.",
+        "After adjustment, the odds were similar (aOR <b>0.44</b>; 95% CI 0.16-1.23)."
+      ],
+      "tip_label": "Why it matters:",
+      "tip": "if a 3-year grad lands on your rank list, these data don&#39;t support a readiness penalty. With only 372 accelerated grads, though, the estimate is still wide.",
+      "citation": "Brenner J, Grbic D, Andriole DA, et al. <i>JAMA Netw Open</i>. 2026;9(12):e2646806. Online Dec 9, 2026. doi:10.1001/jamanetworkopen.2026.46806",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857729"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43159091/"
+        }
+      ]
+    },
+    {
+      "color": "purple",
+      "chips": [
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "Selection",
+          "slate"
+        ]
+      ],
+      "headline": "Delve into my journey: what GenAI did to application essays",
+      "bullets": [
+        "NYU med school essays and IM/anesthesiology personal statements: <b>32,518</b> essays, split before vs after Nov 30, 2022 (ChatGPT&#39;s release).",
+        "<b>33 words</b> got more common afterward, including &quot;journey,&quot; &quot;profound,&quot; and &quot;delve&quot;; essays got slightly shorter but used longer words, broader vocabulary, and higher reading levels.",
+        "Bigger shifts among residency applicants; tone and themes barely moved. GenAI use was not measured directly."
+      ],
+      "tip_label": "Try this:",
+      "tip": "before interview season, agree as a selection committee on what the personal statement is for, and post your program&#39;s stance on acceptable GenAI use.",
+      "citation": "Russell B, Modi U, Park H, Burk-Rafel J. <i>JAMA Netw Open</i>. 2026;9(12):e2648801. Online Dec 11, 2026. doi:10.1001/jamanetworkopen.2026.48801",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857923"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171098/"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "text": "<b>ACGME e-Comm (Dec 7):</b> the 2026 Milestones PPV Report is out (estimates the chance a trainee falls short of Level 4 at graduation); board curricular requirements posted for new combined programs.",
+      "links": [
+        {
+          "label": "Read",
+          "url": "https://www.acgme.org/newsroom/e-communication/2026/december-7-2026/"
+        }
+      ]
+    }
+  ],
+  "acadpeds": [
+    {
+      "chips": [
+        [
+          "Assessment",
+          "teal"
+        ],
+        [
+          "View from APPD",
+          "slate"
+        ]
+      ],
+      "text": "<b>Milestone Levels for Residents Who Are Dismissed or Withdraw from Pediatric Residency Programs.</b> Title only; abstract not reachable this run.",
+      "authors": "Vol 26 Issue 8 (Nov-Dec 2026); issue eTOC Dec 13.",
+      "link_label": "Article",
+      "url": "https://www.academicpedsjnl.net/article/S1876-2859(26)00266-4/fulltext"
+    },
+    {
+      "chips": [
+        [
+          "Scholarship",
+          "teal"
+        ],
+        [
+          "View from APPD",
+          "slate"
+        ]
+      ],
+      "text": "<b>Higher Citation Rates of Network Research Publications in Pediatrics Education.</b> Title only; abstract not reachable this run.",
+      "authors": "Vol 26 Issue 8 (Nov-Dec 2026); issue eTOC Dec 13.",
+      "link_label": "Article",
+      "url": "https://www.academicpedsjnl.net/article/S1876-2859(26)00257-3/fulltext"
+    }
+  ],
+  "quick": [
+    {
+      "chips": [
+        [
+          "Teamwork",
+          "teal"
+        ],
+        [
+          "PHM",
+          "teal"
+        ]
+      ],
+      "text": "<b>Residents + APPs.</b> 27 residents and APPs across 4 inpatient team models: teamwork rose on shared role clarity, fair workload, shared space, staffing continuity, and leaders who set the norms (Wasserman MG et al. <i>Hosp Pediatr</i>. Dec 10).",
+      "url": "https://doi.org/10.1542/hpeds.2026-009590"
+    },
+    {
+      "chips": [
+        [
+          "Advocacy",
+          "coral"
+        ],
+        [
+          "Fellows",
+          "teal"
+        ]
+      ],
+      "text": "<b>Advocacy in PHM fellowship.</b> 59% of PDs offered advocacy education (77% optional); only 40% of fellows had an elective, but 70% would take one. Top barrier: faculty expertise (Hopkins EA et al. <i>Hosp Pediatr</i>. Dec 10).",
+      "url": "https://doi.org/10.1542/hpeds.2026-009503"
+    },
+    {
+      "chips": [
+        [
+          "Feedback",
+          "teal"
+        ],
+        [
+          "Supervision",
+          "teal"
+        ]
+      ],
+      "text": "<b>How residents seek feedback.</b> 11 OB/GYN residents used all 7 strategies; monitoring was most common, direct asking most effective. They weighed vulnerability against the effort a request costs supervisors (van Wijk L et al. <i>Med Teach</i>. Dec 9).",
+      "url": "https://doi.org/10.1080/0142159X.2026.2752859"
+    },
+    {
+      "chips": [
+        [
+          "Assessment",
+          "teal"
+        ],
+        [
+          "CBME",
+          "teal"
+        ]
+      ],
+      "text": "<b>Co-designing WBA.</b> In 11 Change Laboratory sessions, 9 residents and faculty redesigned a program&#39;s WBA, moving from compliance to questioning to action. Open access (Al-Bualy R et al. <i>Adv Health Sci Educ</i>. Dec 10).",
+      "url": "https://doi.org/10.1007/s10459-026-10588-y"
+    }
+  ],
+  "footer": "PubMed alert (Dec 11; 20 of 96 items shown), JGME-only PubMed alert (Dec 10; 0 items), Academic Pediatrics alerts (Dec 8, 10, 11, 13) and Vol 26 Issue 8 eTOC (Dec 13), JAMA collection, ACGME e-Comm. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 16-Dec 13; others first online Nov 30-Dec 13, 2026. Summaries only from abstracts read. No new <i>JGME</i> items. Not checked: 76 alert items not shown, <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.",
+  "podcast": {
+    "file": "audio/2026-12-14-issue-13.mp3",
+    "bytes": 2854661,
+    "seconds": 357,
+    "voice": "en_US-lessac-high"
+  }
+}
