@@ -1,0 +1,264 @@
+{
+  "issue": 14,
+  "date_iso": "2026-12-21",
+  "week_label": "Week of Dec 21, 2026",
+  "breath_title": "The human side of the system.",
+  "breath_text": "Rural residents found it hard to be both doctor and neighbor. Prescribing errors crept up with hours into a shift and fell with experience. And the DIOs who run GME are mostly content, but they name the same headaches many of us do. A fitting holiday-week theme: training works best when we design for the people inside it.",
+  "in_this_issue": [
+    "Nowhere to hide",
+    "Shift hours and errors",
+    "Who are the DIOs?"
+  ],
+  "coffee": {
+    "title": "Coffee break with Beth",
+    "note": "In my own words. Written by Beth, not AI.",
+    "paragraphs": [
+      "Wishing you all a very happy holiday — whether you&#39;re working or spending time with family and friends. I am grateful for you all!"
+    ],
+    "sign": "- Beth"
+  },
+  "calendar": [
+    {
+      "mon": "JAN",
+      "day": "8",
+      "text": "<b>Milestones mid-year window closes.</b>",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/"
+    },
+    {
+      "mon": "JAN",
+      "day": "25",
+      "text": "<b>ACGME LINC: preparing for Resident/Fellow/Faculty Surveys.</b> 5-6 pm CT.",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/"
+    },
+    {
+      "mon": "FEB",
+      "day": "15",
+      "text": "<b>PAS Workshop Chair-elect applications due.</b> Chair-elect for PAS 2028, then Chair for 2029-2030.",
+      "link_label": "PAS",
+      "url": "https://www.pas-meeting.org/"
+    },
+    {
+      "mon": "FEB",
+      "day": "25",
+      "text": "<b>ACGME Annual Educational Conference,</b> Feb 25-27, San Antonio.",
+      "link_label": "ACGME",
+      "url": "https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/"
+    }
+  ],
+  "top": [
+    {
+      "color": "coral",
+      "chips": [
+        [
+          "GME",
+          "teal"
+        ],
+        [
+          "Well-being",
+          "coral"
+        ],
+        [
+          "Rural",
+          "slate"
+        ]
+      ],
+      "headline": "&quot;Nowhere to hide&quot;: when your patient is also your barista",
+      "bullets": [
+        "Interviews with <b>17</b> UBC family medicine residents after <b>8+ weeks</b> of rural training, analyzed with reflexive thematic analysis.",
+        "Residents felt unprepared for frequent incidental patient encounters and dual roles; getting their own care from people they knew and treating coworkers were especially hard.",
+        "Some felt watched and curtailed their activities, and several leaned toward <b>larger centers</b> partly to avoid these boundary challenges."
+      ],
+      "tip_label": "Try this:",
+      "tip": "before a rural or community rotation, add a 10-minute huddle on boundaries: what to do when you run into a patient, where residents get their own care, and who to call.",
+      "citation": "Gingerich A, Quinn E, Thomsen D. <i>J Grad Med Educ</i>. 2026;18(6):684-692. Epub Dec 15, 2026. doi:10.4300/JGME-D-26-00026.1",
+      "links": [
+        {
+          "label": "Full text (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13871951/"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195723/"
+        }
+      ]
+    },
+    {
+      "color": "teal",
+      "chips": [
+        [
+          "Peds",
+          "teal"
+        ],
+        [
+          "Patient safety",
+          "coral"
+        ],
+        [
+          "Supervision",
+          "teal"
+        ]
+      ],
+      "headline": "Hour 12 vs hour 2: what EHR metadata says about prescribing errors",
+      "bullets": [
+        "Stanford children&#39;s hospital, 2020-2024: <b>2,012,333</b> orders from <b>1,709</b> prescribers; <b>26,079 (1.3%)</b> suspected intercepted errors, flagged by algorithm.",
+        "Odds of error rose with hours into the shift (OR <b>1.09 per 5 hours</b>), with new medications (OR 1.36), and with doses below the patient&#39;s prior range (OR 1.89).",
+        "Odds fell with prescriber experience (OR <b>0.91 per year</b>) and experience with that drug (OR 0.86 per 100 orders); 12% of dosing errors were 10-fold or more."
+      ],
+      "tip_label": "Why it matters:",
+      "tip": "it&#39;s a concrete case for extra order double-checks late in long shifts and for new interns, and it shows error data can come from metadata instead of self-report.",
+      "citation": "Tawfik D, Nguyen L, Jacobson D, et al. <i>Hosp Pediatr</i>. Online Dec 10, 2026. doi:10.1542/hpeds.2026-009761",
+      "links": [
+        {
+          "label": "Full text",
+          "url": "https://doi.org/10.1542/hpeds.2026-009761"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160319/"
+        }
+      ]
+    },
+    {
+      "color": "slate",
+      "chips": [
+        [
+          "GME leadership",
+          "teal"
+        ],
+        [
+          "Workforce",
+          "slate"
+        ]
+      ],
+      "headline": "Meet the DIOs: first national snapshot of who runs GME",
+      "bullets": [
+        "NADIO&#39;s 52-item survey: <b>187 of 413</b> DIOs responded (45%) from 45 states; <b>70%</b> were former program directors.",
+        "Median time as DIO: <b>4 years</b>. Median protected effort was <b>0.72 FTE</b>, against a median <b>35 hours a week</b> on DIO duties.",
+        "Most were satisfied, but top dissatisfiers were ACGME mandates, resident remediation, and ineffective faculty. 13.9% had unionized trainees."
+      ],
+      "tip_label": "Why it matters:",
+      "tip": "if you&#39;re eyeing a DIO path, the job is mostly full-time and often built on PD experience. Remediation is a shared pain point worth tackling together.",
+      "citation": "Chien GW, Ogunyemi DA, Sankari A, Colton L, Angus SV, Guralnick S. <i>J Grad Med Educ</i>. 2026;18(6):708-713. Epub Dec 15, 2026. doi:10.4300/JGME-D-26-00567.1",
+      "links": [
+        {
+          "label": "Full text (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13871969/"
+        },
+        {
+          "label": "Abstract (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43195752/"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "text": "<b>ACGME e-Comm (Dec 14):</b> the Board voted to drop the core/detail/outcome labels on requirements, effective with the major Common Program Requirements revision (no earlier than 2028). Pediatric Cardiac Anesthesiology requirements are open for comment through Jan 27.",
+      "links": [
+        {
+          "label": "Read",
+          "url": "https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/"
+        }
+      ]
+    }
+  ],
+  "acadpeds": [
+    {
+      "chips": [
+        [
+          "Assessment",
+          "teal"
+        ],
+        [
+          "EPAs",
+          "teal"
+        ]
+      ],
+      "text": "<b>Who Writes, How Much and How Soon: Factors Associated with Quality of Narrative Feedback on EPA Reports.</b> Open access. Title only; abstract not reachable this run.",
+      "authors": "Cohen D, Rao M, Eva K, Kirpalani A, Mackin R. In press per Dec 19 alert.",
+      "link_label": "Article",
+      "url": "https://www.academicpedsjnl.net/article/S1876-2859(26)00557-7/fulltext"
+    },
+    {
+      "chips": [
+        [
+          "Assessment",
+          "teal"
+        ],
+        [
+          "Methods",
+          "slate"
+        ]
+      ],
+      "text": "<b>Approach to Systematically Appraising Validity Evidence in Learner Assessment Tools.</b> Open access. Title only; abstract not reachable this run.",
+      "authors": "Li ST, Hilgenberg S, Lockspeiser T. In press per Dec 19 alert.",
+      "link_label": "Article",
+      "url": "https://www.academicpedsjnl.net/article/S1876-2859(26)00563-2/fulltext"
+    },
+    {
+      "chips": [
+        [
+          "Reflection",
+          "coral"
+        ]
+      ],
+      "text": "<b>The Weight of Failure.</b> Essay; no abstract.",
+      "authors": "Oboli VN (Yale PEM). Online Dec 17, 2026.",
+      "link_label": "Article",
+      "url": "https://doi.org/10.1016/j.acap.2026.103777"
+    }
+  ],
+  "quick": [
+    {
+      "chips": [
+        [
+          "Leadership",
+          "teal"
+        ],
+        [
+          "Faculty",
+          "slate"
+        ]
+      ],
+      "text": "<b>Succession planning.</b> Stanford hospitalists argue for leadership term limits with clear renewal criteria, growing internal successors early, structured handoffs, and contingency plans for key roles (Ahuja N et al. <i>Acad Med</i>. Dec 17).",
+      "url": "https://doi.org/10.1093/acamed/wvag400"
+    },
+    {
+      "chips": [
+        [
+          "Curriculum",
+          "teal"
+        ],
+        [
+          "Rural",
+          "slate"
+        ]
+      ],
+      "text": "<b>Rural psychiatry training.</b> 17 Alberta residents preferred hands-on rural rotations to didactics; 100% rotation satisfaction. Only 17.6% wanted full-time rural work, but 88.2% liked hybrid tele/fly-in models (Paquet J et al. <i>JGME</i>. Dec 15).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13871942/"
+    },
+    {
+      "chips": [
+        [
+          "AI",
+          "purple"
+        ],
+        [
+          "Empathy",
+          "coral"
+        ]
+      ],
+      "text": "<b>Empathy in the age of AI.</b> Commentary: treat empathy as a relational practice, not a trait or a machine&#39;s inner state. Chatbots&#39; higher empathy ratings in text comparisons don&#39;t show patient benefit (Daly MJ. <i>Acad Med</i>. Dec 9).",
+      "url": "https://doi.org/10.1093/acamed/wvag379"
+    }
+  ],
+  "footer": "PubMed alert (Dec 18; 20 of 112 items shown), JGME-only PubMed alert (Dec 17; 0 items), PubMed alert (Dec 11) for Dec 9-10 items, Academic Pediatrics alerts (Dec 18, 19, 20), JAMA collection, ACGME e-Comm, PAS email. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 23-Dec 20; others first online Dec 7-Dec 20, 2026. Summaries only from abstracts read. No new med ed items in <i>Pediatrics</i>. Not checked: 92 alert items not shown, <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.",
+  "podcast": {
+    "file": "audio/2026-12-21-issue-14.mp3",
+    "bytes": 2741603,
+    "seconds": 343,
+    "voice": "en_US-lessac-high"
+  }
+}

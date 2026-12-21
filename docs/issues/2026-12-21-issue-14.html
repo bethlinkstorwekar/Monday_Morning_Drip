@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Issue 14 - The Monday Morning Drip</title>
+<meta name="description" content="The human side of the system.">
+<meta property="og:title" content="Issue 14 - The Monday Morning Drip">
+<meta property="og:description" content="The human side of the system.">
+<meta property="og:image" content="https://bethlinkstorwekar.github.io/Monday_Morning_Drip/cover.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+<link rel="alternate" type="application/rss+xml" title="The Monday Morning Drip" href="../feed.xml">
+<link rel="alternate" type="application/rss+xml" title="The Monday Morning Drip (podcast)" href="../podcast.xml">
+<style>
+:root{--teal:#0e6e73;--teal-dk:#0a5357;--coral:#e2574c;--purple:#6b4c9a;--slate:#44525f;--gold:#f4b73f;
+--ink:#1d2733;--muted:#5a6776;--line:#dfe4e9;--cream:#fff6e0;--blush:#fdecea;--mint:#e3f3f2;
+--gray:#f2f4f6;--page:#f5f3ee;--card:#ffffff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 Helvetica,Arial,sans-serif}
+a{color:var(--teal)}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* sticky top bar */
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{font:bold 22px/1.1 var(--serif);color:var(--teal);text-decoration:none;flex:1}
+.brand span{color:var(--coral)}
+.brand small{display:block;font:italic 13px var(--serif);color:var(--muted);font-weight:normal}
+.pills{display:flex;gap:8px}
+.pill{text-decoration:none;font-weight:bold;font-size:14px;padding:9px 16px;border-radius:999px;
+  border:2px solid var(--teal);color:var(--teal);white-space:nowrap}
+.pill.on{background:var(--teal);color:#fff}
+.pill:hover{box-shadow:0 2px 8px rgba(14,110,115,.25)}
+
+.switch{display:flex;border:2px solid var(--teal);border-radius:14px;overflow:hidden;background:#fff}
+.seg{display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:var(--teal);padding:6px 18px;min-width:150px;line-height:1.2}
+.seg + .seg{border-left:2px solid var(--teal)}
+.seg .t{font-weight:bold;font-size:15px}
+.seg .s{font-size:11.5px;color:var(--muted);margin-top:2px}
+.seg.on{background:var(--teal);color:#fff}.seg.on .s{color:#d6ecea}
+.seg:not(.on):hover{background:var(--mint)}
+
+/* past issues band */
+.past{background:var(--teal);color:#fff}
+.past .w{padding-top:18px;padding-bottom:18px}
+.past-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.past-t{font:bold 20px var(--serif)}
+.past-all{background:var(--gold);color:var(--ink);font-weight:bold;text-decoration:none;padding:9px 18px;border-radius:999px;white-space:nowrap}
+.past-all:hover{filter:brightness(1.05);box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.pcs{display:flex;gap:12px;margin-top:14px;overflow-x:auto;padding-bottom:4px}
+.pc{flex:0 0 250px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px 14px;
+  text-decoration:none;color:#fff;display:flex;flex-direction:column;gap:3px}
+.pc:hover{background:rgba(255,255,255,.18)}
+.pn{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#ffd98a}
+.ph{font:bold 16px/1.3 var(--serif)}
+.pd{font-size:12px;color:#d6ecea}
+.past-bottom{margin-top:10px}
+
+/* hero */
+.hero{background:var(--cream);border-bottom:4px solid var(--teal)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;padding-top:40px;padding-bottom:40px;align-items:start}
+.kicker{font-size:12px;letter-spacing:1.5px;color:var(--coral);font-weight:bold;text-transform:uppercase}
+.hero h1{font:bold 46px/1.08 var(--serif);margin:10px 0 14px;color:var(--ink)}
+.hero .lede{font-size:18px;line-height:1.6;margin:0}
+.inissue{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.inissue b{font-size:12px;letter-spacing:1px;color:var(--muted);text-transform:uppercase;margin-right:2px}
+.inissue a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;
+  text-decoration:none;color:var(--ink)}
+.inissue a:hover{border-color:var(--teal);color:var(--teal)}
+.side-hero{display:flex;flex-direction:column;gap:14px}
+.listen{background:var(--teal);color:#fff;border-radius:16px;padding:18px 18px 16px;box-shadow:0 6px 20px rgba(14,110,115,.25)}
+.listen .lt{font:bold 20px var(--serif)}
+.listen .ls{font-size:13px;color:#d6ecea;margin:2px 0 12px}
+.listen audio{width:100%;display:block}
+.listen a{color:#fff}
+.meta{font-size:14px;color:var(--muted)}
+.ainote{border:1px dashed #d9cfae;border-radius:10px;padding:10px 12px;font-size:12.5px;color:var(--muted);background:rgba(255,255,255,.5)}
+.older{background:var(--blush);border-radius:10px;padding:10px 14px;font-size:14px}
+
+/* body grid */
+.grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:40px;padding-top:36px;padding-bottom:20px}
+.aside{position:sticky;top:84px;align-self:start;display:flex;flex-direction:column;gap:22px}
+.sec{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:12px;font-weight:bold;letter-spacing:1.5px;white-space:nowrap;text-transform:uppercase}
+.sec::after{content:"";flex:1;border-bottom:2px solid currentColor;opacity:.8}
+.block{margin-bottom:36px}
+.more{font-weight:bold;text-decoration:none;white-space:nowrap}
+.chip{display:inline-block;font-size:10.5px;font-weight:bold;letter-spacing:.5px;padding:3px 8px;border-radius:999px;margin-right:4px;text-transform:uppercase;vertical-align:middle}
+
+/* top reads */
+.card{background:var(--card);border-radius:16px;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.04);
+  display:grid;grid-template-columns:64px minmax(0,1fr);overflow:hidden;scroll-margin-top:84px}
+.card .num{background:var(--c);color:#fff;font:bold 34px var(--serif);display:flex;justify-content:center;padding-top:18px}
+.card .in{padding:18px 22px 20px}
+.card h3{font:bold 23px/1.25 var(--serif);margin:10px 0 12px}
+.card ul{margin:0 0 12px;padding-left:20px}.card li{margin-bottom:8px}.card li::marker{color:var(--c);font-weight:bold}
+.tip{background:var(--gray);border-left:4px solid var(--c);border-radius:0 10px 10px 0;padding:10px 14px;font-size:15px;margin:4px 0 12px}
+.tip b{color:var(--c)}
+.cite{font-size:12.5px;color:var(--muted)}
+.btn{display:inline-block;font-size:13px;font-weight:bold;color:#fff;background:var(--c);text-decoration:none;padding:8px 16px;border-radius:999px;margin:12px 6px 0 0}
+.btn:hover{filter:brightness(1.1)}
+
+/* Coffee Break with Beth (human-written column) */
+.coffee{background:var(--cream);border:2px solid var(--gold);border-radius:16px;padding:18px 22px;margin-bottom:28px}
+.coffee .ck{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:var(--coral);text-transform:uppercase}
+.coffee .cn{font-size:12.5px;font-style:italic;color:var(--muted);margin-top:2px}
+.coffee .ct{margin-top:10px;font-size:16px;line-height:1.65}
+.coffee .ct p{margin:0 0 10px}
+.coffee .cs{font:italic 16px var(--serif)}
+
+/* sidebar */
+.cal{background:var(--card);border-radius:16px;padding:18px 18px 6px;box-shadow:0 1px 3px rgba(0,0,0,.06);border-top:5px solid var(--coral)}
+.ev{display:flex;gap:12px;align-items:flex-start;padding-bottom:14px;font-size:14.5px;line-height:1.45}
+.date{flex:0 0 50px;border:2px solid var(--coral);border-radius:8px;overflow:hidden;text-align:center;background:#fff}
+.date .m{background:var(--coral);color:#fff;font-size:10px;font-weight:bold;letter-spacing:1px;padding:2px 0}
+.date .d{font:bold 20px var(--serif);padding:2px 0 3px}
+.news{background:var(--mint);border-radius:14px;padding:16px 18px;margin-bottom:12px;font-size:14.5px}
+
+/* card grids */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tile{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06);font-size:15px;border-top:4px solid var(--line)}
+.tile .chips{margin-bottom:8px}
+.tile .au{color:var(--muted);font-size:13px}
+.tiles.quick .tile{font-size:14.5px;background:transparent;box-shadow:none;border:1px solid var(--line);border-top:4px solid var(--line)}
+
+.foot{background:var(--card);border-radius:14px;padding:16px 18px;font-size:13px;color:var(--muted);margin:10px 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.sign{text-align:center;font-size:13px;color:var(--muted);padding:6px 0 18px}
+.nav{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding-bottom:40px}
+.nav a{font-weight:bold;text-decoration:none}
+
+/* archive */
+.arch-hero h1{font-size:40px}
+.issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px;padding:36px 0 50px}
+.issue{display:block;background:var(--card);border-radius:16px;padding:20px 22px;text-decoration:none;color:var(--ink);
+  box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.04);border-top:5px solid var(--teal);transition:transform .15s}
+.issue:hover{transform:translateY(-2px)}
+.issue .n{font-size:12px;font-weight:bold;letter-spacing:1.5px;color:var(--coral);text-transform:uppercase}
+.issue h2{font:bold 22px/1.25 var(--serif);margin:6px 0 8px;color:var(--teal)}
+.issue p{margin:0 0 10px;font-size:14.5px;color:var(--muted)}
+.issue .tags{font-size:13px;color:var(--ink)}
+.badges{margin-top:8px;min-height:20px}
+.badge{display:inline-block;background:var(--teal);color:#fff;border-radius:999px;font-size:11px;font-weight:bold;padding:2px 9px;margin-right:6px}
+.issue.latest{border-top-color:var(--coral)}
+
+@media (max-width:900px){
+  .hero .w,.grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .aside{display:contents}
+  .aside .s-cal{order:-1}.aside .s-news{order:1}
+  .hero h1{font-size:34px}
+}
+@media (max-width:560px){
+  .w{padding:0 16px}
+  .top .w{flex-wrap:wrap;gap:8px;padding-top:8px;padding-bottom:10px}
+  .brand{font-size:19px}.brand small{display:none}
+  .switch{width:100%}.seg{flex:1;min-width:0;padding:6px 10px;text-align:center}
+  .seg .t{font-size:14px}
+  .past-t{font-size:17px}.past-all{padding:7px 14px;font-size:14px}.pc{flex-basis:210px}
+  .hero .w{padding-top:26px;padding-bottom:26px}
+  .hero h1{font-size:29px}.hero .lede{font-size:16.5px}
+  .card{grid-template-columns:minmax(0,1fr)}
+  .card .num{justify-content:flex-start;padding:8px 18px;font-size:22px}
+  .card .in{padding:14px 16px 16px}.card h3{font-size:20px}
+  .tiles,.issues{grid-template-columns:minmax(0,1fr)}
+}
+</style></head>
+<body><header class="top"><div class="w"><a class="brand" href="../index.html">The Monday Morning <span>Drip</span><small>Pediatric med ed for the busy educator</small></a><nav class="switch" aria-label="Site"><a class="seg on" href="../index.html" aria-current="page"><span class="t">&#9749; Current issue</span><span class="s">Issue 14</span></a><a class="seg" href="../archive.html"><span class="t">&#128218; Archive</span><span class="s">Browse all 14 issues</span></a></nav></div></header><section class="hero"><div class="w"><div><div class="kicker">Issue 14 &middot; Week of Dec 21, 2026</div><h1>The human side of the system.</h1><p class="lede">Rural residents found it hard to be both doctor and neighbor. Prescribing errors crept up with hours into a shift and fell with experience. And the DIOs who run GME are mostly content, but they name the same headaches many of us do. A fitting holiday-week theme: training works best when we design for the people inside it.</p><div class="inissue"><b>In this issue</b><a href="#read-1">Nowhere to hide</a><a href="#read-2">Shift hours and errors</a><a href="#read-3">Who are the DIOs?</a></div></div><div class="side-hero"><section class="listen"><div class="lt">&#127911; Listen to this issue</div><div class="ls">~6-min audio edition &middot; AI-narrated &middot; <a href="../podcast.xml">Subscribe</a></div><audio controls preload="none" src="../audio/2026-12-21-issue-14.mp3"></audio></section><div class="meta">&#9749; Freshly brewed every Monday &middot; ~5-min read</div><div class="ainote"><b>Heads up:</b> this digest is AI-generated (compiled by Claude) and may not have been fully checked by me. Summaries can contain errors, so please verify with the original source before citing or acting on anything.</div></div></div></section><section class="past past-top"><div class="w"><div class="past-head"><div class="past-t">&#128218; Catch up on past issues</div><a class="past-all" href="../archive.html">See all 14 issues &rarr;</a></div><div class="pcs"><a class="pc" href="../issues/2026-12-14-issue-13.html"><span class="pn">Issue 13 &middot; Audio</span><span class="ph">Who gets a voice in how we teach and judge?</span><span class="pd">Week of Dec 14, 2026</span></a><a class="pc" href="../issues/2026-12-07-issue-12.html"><span class="pn">Issue 12 &middot; Audio</span><span class="ph">Who stays, who stumbles, and who tells the story?</span><span class="pd">Week of Dec 7, 2026</span></a><a class="pc" href="../issues/2026-11-30-issue-11.html"><span class="pn">Issue 11 &middot; Audio</span><span class="ph">What stays human?</span><span class="pd">Week of Nov 30, 2026</span></a><a class="pc" href="../issues/2026-11-23-issue-10.html"><span class="pn">Issue 10 &middot; Audio</span><span class="ph">Judge, coach, or co-signer?</span><span class="pd">Week of Nov 23, 2026</span></a></div></div></section><div class="w grid"><main><section class="coffee"><div class="ck">&#9749; Coffee break with Beth</div><div class="cn">In my own words. Written by Beth, not AI.</div><div class="ct"><p>Wishing you all a very happy holiday — whether you&#39;re working or spending time with family and friends. I am grateful for you all!</p><div class="cs">- Beth</div></div></section><div class="sec" style="color:var(--teal)">Top reads</div><article class="card" id="read-1" style="--c:#e2574c"><div class="num">1</div><div class="in"><span class="chip" style="color:#0e6e73;background:#0e6e731a">GME</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Well-being</span><span class="chip" style="color:#44525f;background:#44525f1a">Rural</span><h3>&quot;Nowhere to hide&quot;: when your patient is also your barista</h3><ul><li>Interviews with <b>17</b> UBC family medicine residents after <b>8+ weeks</b> of rural training, analyzed with reflexive thematic analysis.</li><li>Residents felt unprepared for frequent incidental patient encounters and dual roles; getting their own care from people they knew and treating coworkers were especially hard.</li><li>Some felt watched and curtailed their activities, and several leaned toward <b>larger centers</b> partly to avoid these boundary challenges.</li></ul><div class="tip"><b>Try this:</b> before a rural or community rotation, add a 10-minute huddle on boundaries: what to do when you run into a patient, where residents get their own care, and who to call.</div><div class="cite">Gingerich A, Quinn E, Thomsen D. <i>J Grad Med Educ</i>. 2026;18(6):684-692. Epub Dec 15, 2026. doi:10.4300/JGME-D-26-00026.1</div><a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13871951/">Full text (PMC) &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43195723/">Abstract (PubMed) &rsaquo;</a></div></article><article class="card" id="read-2" style="--c:#0e6e73"><div class="num">2</div><div class="in"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Peds</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Patient safety</span><span class="chip" style="color:#0e6e73;background:#0e6e731a">Supervision</span><h3>Hour 12 vs hour 2: what EHR metadata says about prescribing errors</h3><ul><li>Stanford children&#39;s hospital, 2020-2024: <b>2,012,333</b> orders from <b>1,709</b> prescribers; <b>26,079 (1.3%)</b> suspected intercepted errors, flagged by algorithm.</li><li>Odds of error rose with hours into the shift (OR <b>1.09 per 5 hours</b>), with new medications (OR 1.36), and with doses below the patient&#39;s prior range (OR 1.89).</li><li>Odds fell with prescriber experience (OR <b>0.91 per year</b>) and experience with that drug (OR 0.86 per 100 orders); 12% of dosing errors were 10-fold or more.</li></ul><div class="tip"><b>Why it matters:</b> it&#39;s a concrete case for extra order double-checks late in long shifts and for new interns, and it shows error data can come from metadata instead of self-report.</div><div class="cite">Tawfik D, Nguyen L, Jacobson D, et al. <i>Hosp Pediatr</i>. Online Dec 10, 2026. doi:10.1542/hpeds.2026-009761</div><a class="btn" href="https://doi.org/10.1542/hpeds.2026-009761">Full text &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43160319/">Abstract (PubMed) &rsaquo;</a></div></article><article class="card" id="read-3" style="--c:#44525f"><div class="num">3</div><div class="in"><span class="chip" style="color:#0e6e73;background:#0e6e731a">GME leadership</span><span class="chip" style="color:#44525f;background:#44525f1a">Workforce</span><h3>Meet the DIOs: first national snapshot of who runs GME</h3><ul><li>NADIO&#39;s 52-item survey: <b>187 of 413</b> DIOs responded (45%) from 45 states; <b>70%</b> were former program directors.</li><li>Median time as DIO: <b>4 years</b>. Median protected effort was <b>0.72 FTE</b>, against a median <b>35 hours a week</b> on DIO duties.</li><li>Most were satisfied, but top dissatisfiers were ACGME mandates, resident remediation, and ineffective faculty. 13.9% had unionized trainees.</li></ul><div class="tip"><b>Why it matters:</b> if you&#39;re eyeing a DIO path, the job is mostly full-time and often built on PD experience. Remediation is a shared pain point worth tackling together.</div><div class="cite">Chien GW, Ogunyemi DA, Sankari A, Colton L, Angus SV, Guralnick S. <i>J Grad Med Educ</i>. 2026;18(6):708-713. Epub Dec 15, 2026. doi:10.4300/JGME-D-26-00567.1</div><a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13871969/">Full text (PMC) &rsaquo;</a><a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/43195752/">Abstract (PubMed) &rsaquo;</a></div></article></main><aside class="aside"><section class="s-cal"><div class="sec" style="color:var(--coral)">Mark your calendar</div><div class="cal"><div class="ev"><div class="date"><div class="m">JAN</div><div class="d">8</div></div><div><b>Milestones mid-year window closes.</b> <a class="more" href="https://www.acgme.org/newsroom/e-communication/2026/october-26-2026/">ACGME &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">JAN</div><div class="d">25</div></div><div><b>ACGME LINC: preparing for Resident/Fellow/Faculty Surveys.</b> 5-6 pm CT. <a class="more" href="https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/">ACGME &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">FEB</div><div class="d">15</div></div><div><b>PAS Workshop Chair-elect applications due.</b> Chair-elect for PAS 2028, then Chair for 2029-2030. <a class="more" href="https://www.pas-meeting.org/">PAS &rsaquo;</a></div></div><div class="ev"><div class="date"><div class="m">FEB</div><div class="d">25</div></div><div><b>ACGME Annual Educational Conference,</b> Feb 25-27, San Antonio. <a class="more" href="https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/">ACGME &rsaquo;</a></div></div></div></section><section class="s-news"><div class="sec" style="color:var(--teal)">APPD &amp; GME news</div><div class="news"><b>ACGME e-Comm (Dec 14):</b> the Board voted to drop the core/detail/outcome labels on requirements, effective with the major Common Program Requirements revision (no earlier than 2028). Pediatric Cardiac Anesthesiology requirements are open for comment through Jan 27. <a class="more" href="https://www.acgme.org/newsroom/e-communication/2026/december-14-2026/">Read &rsaquo;</a></div></section></aside></div><div class="w"><section class="block"><div class="sec" style="color:var(--slate)">From Academic Pediatrics</div><div class="tiles"><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Assessment</span><span class="chip" style="color:#0e6e73;background:#0e6e731a">EPAs</span></div><b>Who Writes, How Much and How Soon: Factors Associated with Quality of Narrative Feedback on EPA Reports.</b> Open access. Title only; abstract not reachable this run. <span class="au">Cohen D, Rao M, Eva K, Kirpalani A, Mackin R. In press per Dec 19 alert.</span> <a class="more" href="https://www.academicpedsjnl.net/article/S1876-2859(26)00557-7/fulltext">Article &rsaquo;</a></div><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Assessment</span><span class="chip" style="color:#44525f;background:#44525f1a">Methods</span></div><b>Approach to Systematically Appraising Validity Evidence in Learner Assessment Tools.</b> Open access. Title only; abstract not reachable this run. <span class="au">Li ST, Hilgenberg S, Lockspeiser T. In press per Dec 19 alert.</span> <a class="more" href="https://www.academicpedsjnl.net/article/S1876-2859(26)00563-2/fulltext">Article &rsaquo;</a></div><div class="tile" style="border-top-color:#e2574c"><div class="chips"><span class="chip" style="color:#e2574c;background:#e2574c1a">Reflection</span></div><b>The Weight of Failure.</b> Essay; no abstract. <span class="au">Oboli VN (Yale PEM). Online Dec 17, 2026.</span> <a class="more" href="https://doi.org/10.1016/j.acap.2026.103777">Article &rsaquo;</a></div></div></section><section class="block"><div class="sec" style="color:var(--slate)">Quick hits</div><div class="tiles quick"><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Leadership</span><span class="chip" style="color:#44525f;background:#44525f1a">Faculty</span></div><b>Succession planning.</b> Stanford hospitalists argue for leadership term limits with clear renewal criteria, growing internal successors early, structured handoffs, and contingency plans for key roles (Ahuja N et al. <i>Acad Med</i>. Dec 17). <a class="more" href="https://doi.org/10.1093/acamed/wvag400">Full text &rsaquo;</a></div><div class="tile" style="border-top-color:#0e6e73"><div class="chips"><span class="chip" style="color:#0e6e73;background:#0e6e731a">Curriculum</span><span class="chip" style="color:#44525f;background:#44525f1a">Rural</span></div><b>Rural psychiatry training.</b> 17 Alberta residents preferred hands-on rural rotations to didactics; 100% rotation satisfaction. Only 17.6% wanted full-time rural work, but 88.2% liked hybrid tele/fly-in models (Paquet J et al. <i>JGME</i>. Dec 15). <a class="more" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13871942/">Full text &rsaquo;</a></div><div class="tile" style="border-top-color:#6b4c9a"><div class="chips"><span class="chip" style="color:#6b4c9a;background:#6b4c9a1a">AI</span><span class="chip" style="color:#e2574c;background:#e2574c1a">Empathy</span></div><b>Empathy in the age of AI.</b> Commentary: treat empathy as a relational practice, not a trait or a machine&#39;s inner state. Chatbots&#39; higher empathy ratings in text comparisons don&#39;t show patient benefit (Daly MJ. <i>Acad Med</i>. Dec 9). <a class="more" href="https://doi.org/10.1093/acamed/wvag379">Full text &rsaquo;</a></div></div></section><div class="foot"><b style="color:var(--ink)">Sources &amp; caveats:</b> PubMed alert (Dec 18; 20 of 112 items shown), JGME-only PubMed alert (Dec 17; 0 items), PubMed alert (Dec 11) for Dec 9-10 items, Academic Pediatrics alerts (Dec 18, 19, 20), JAMA collection, ACGME e-Comm, PAS email. Windows: <i>Acad Pediatr</i>, <i>JGME</i>, <i>Pediatrics</i> Nov 23-Dec 20; others first online Dec 7-Dec 20, 2026. Summaries only from abstracts read. No new med ed items in <i>Pediatrics</i>. Not checked: 92 alert items not shown, <i>J Pediatr</i>, <i>JAMA Pediatr</i>, <i>TLM</i>, <i>PME</i>, NEJM, BMJ, Lancet, <i>Ann Intern Med</i>, JGIM, JHM; APPD/ABP/NRMP/AAMC news. Verify before citing.</div></div><section class="past past-bottom"><div class="w"><div class="past-head"><div class="past-t">&#128218; Keep reading: more from the archive</div><a class="past-all" href="../archive.html">See all 14 issues &rarr;</a></div><div class="pcs"><a class="pc" href="../issues/2026-12-14-issue-13.html"><span class="pn">Issue 13 &middot; Audio</span><span class="ph">Who gets a voice in how we teach and judge?</span><span class="pd">Week of Dec 14, 2026</span></a><a class="pc" href="../issues/2026-12-07-issue-12.html"><span class="pn">Issue 12 &middot; Audio</span><span class="ph">Who stays, who stumbles, and who tells the story?</span><span class="pd">Week of Dec 7, 2026</span></a><a class="pc" href="../issues/2026-11-30-issue-11.html"><span class="pn">Issue 11 &middot; Audio</span><span class="ph">What stays human?</span><span class="pd">Week of Nov 30, 2026</span></a><a class="pc" href="../issues/2026-11-23-issue-10.html"><span class="pn">Issue 10 &middot; Audio</span><span class="ph">Judge, coach, or co-signer?</span><span class="pd">Week of Nov 23, 2026</span></a></div></div></section><div class="w"><div class="sign">The Monday Morning Drip &middot; AI-generated by Claude, not fully reviewed &middot; see you next Monday &#9749;</div></div><div class="w"><nav class="nav"><a href="../issues/2026-12-14-issue-13.html">&lsaquo; Issue 13</a><a href="../archive.html">All issues</a><span></span></nav></div></body></html>
